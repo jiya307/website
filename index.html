@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Aurora — Beautiful One‑Page Template</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="index.css" rel="stylesheet">
+  <meta name="description" content="A modern, responsive single-file landing page with subtle animations and glassmorphism." />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">A</div>
+        <div>
+          <h1>Aurora</h1>
+          <div style="font-size:12px;color:var(--muted);">Design • Brand • Web</div>
+        </div>
+      </div>
+
+      <nav>
+        <a href="#features">Features</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+        <a class="cta" href="#contact">Get Started</a>
+      </nav>
+
+      <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+    </header>
+
+    <main>
+        
+      <section class="hero">
+        <div class="hero-card fade-up">
+          <h2>Beautiful interfaces that feel alive</h2>
+          <p class="lead">A single-file landing page template with modern visuals, responsive layout and micro-interactions — perfect for portfolios, agencies and side projects.</p>
+          <div class="hero-cta">
+            <button class="btn btn-primary" onclick="scrollToSection('pricing')">Explore Plans</button>
+            <button class="btn btn-ghost" onclick="scrollToSection('contact')">Contact Team</button>
+          </div>
+
+          <div class="features" style="margin-top:20px">
+            <div class="feature">
+              <strong>Fast</strong>
+              <h3>Performance-first</h3>
+              <p>Lightweight markup and modern CSS for smooth performance on mobile and desktop.</p>
+            </div>
+            <div class="feature">
+              <strong>Flexible</strong>
+              <h3>Fully responsive</h3>
+              <p>Grid and flex layouts adapt to any screen size — no extra frameworks required.</p>
+            </div>
+            <div class="feature">
+              <strong>Custom</strong>
+              <h3>Easy to edit</h3>
+              <p>Clean structure and comments make customizing quick and intuitive.</p>
+            </div>
+          </div>
+        </div>
+
+        <aside class="stats fade-up">
+          <div class="card-stat">
+            <div class="small">Active Clients</div>
+            <div class="stat-num">1,284</div>
+            <div class="small">Trusted by startups & creators</div>
+          </div>
+          <div class="card-stat">
+            <div class="small">Projects Delivered</div>
+            <div class="stat-num">3,520</div>
+            <div class="small">Designs, websites and microapps</div>
+          </div>
+          <div class="card-stat">
+            <div class="small">Avg. Satisfaction</div>
+            <div class="stat-num">98%</div>
+            <div class="small">Fast turnarounds, clear feedback loops</div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="gallery">
+        <h3 style="font-family:'Playfair Display',serif">Gallery</h3>
+        <p style="margin-top:6px;color:var(--muted)">Some sample cover images — replace with your own screenshots or photos.</p>
+        <div class="gallery fade-up" style="margin-top:14px">
+          <div class="media" style="background-image:linear-gradient(180deg, rgba(0,0,0,0.18), transparent), url(https://images.unsplash.com/photo-1606160054803-1d3628097c07?q=80&w=1264&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D)"></div>
+          <div class="media" style="background-image:linear-gradient(180deg, rgba(0,0,0,0.18), transparent), url(https://images.unsplash.com/photo-1552083940-86877723de7a?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D)"></div>
+          <div class="media" style="background-image:linear-gradient(180deg, rgba(0,0,0,0.18), transparent), url(https://images.unsplash.com/photo-1531147646552-1eec68116469?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D)"></div>
+        </div>
+        <div class="gallery fade-up" style="margin-top:14px">
+          <div class="media" style="background-image:linear-gradient(180deg, rgba(0,0,0,0.18), transparent), url(https://images.unsplash.com/photo-1484950763426-56b5bf172dbb?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D)"></div>
+          <div class="media" style="background-image:linear-gradient(180deg, rgba(0,0,0,0.18), transparent), url(https://images.unsplash.com/photo-1482784160316-6eb046863ece?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D)"></div>
+          <div class="media" style="background-image:linear-gradient(180deg, rgba(0,0,0,0.18), transparent), url(https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=2072&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D)"></div>
+        </div>
+        <div class="gallery fade-up" style="margin-top:14px">
+          <div class="media" style="background-image:linear-gradient(180deg, rgba(0,0,0,0.18), transparent), url(https://plus.unsplash.com/premium_photo-1666874682074-0e0fdefd8f8a?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D)"></div>
+          <div class="media" style="background-image:linear-gradient(180deg, rgba(0,0,0,0.18), transparent), url(https://images.unsplash.com/photo-1614103909223-dc6b5619635b?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D)"></div>
+          <div class="media" style="background-image:linear-gradient(180deg, rgba(0,0,0,0.18), transparent), url(https://images.unsplash.com/photo-1491466424936-e304919aada7?q=80&w=2069&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D)"></div>
+        </div>
+        <div class="gallery fade-up" style="margin-top:14px">
+          <div class="media" style="background-image:linear-gradient(180deg, rgba(0,0,0,0.18), transparent), url(https://plus.unsplash.com/premium_photo-1664438942574-e56510dc5ce5?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D)"></div>
+          <div class="media" style="background-image:linear-gradient(180deg, rgba(0,0,0,0.18), transparent), url(https://plus.unsplash.com/premium_vector-1697729784253-cc84ce68e472?q=80&w=2360&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D)"></div>
+          <div class="media" style="background-image:linear-gradient(180deg, rgba(0,0,0,0.18), transparent), url(https://images.unsplash.com/vector-1742996363326-7a2fb198a63d?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D)"></div>
+        </div>
+      </section>
+
+      <section id="pricing" style="margin-top:4px">
+        <h3 style="font-family:'Playfair Display',serif">Pricing</h3>
+        <p style="color:var(--muted);margin-top:6px">Simple, predictable pricing for creators and teams.</p>
+        <div class="pricing fade-up" style="margin-top:18px">
+          <div class="plan">
+            <h4>Starter</h4>
+            <div class="price">₹0</div>
+            <div class="small">Perfect for experimenting</div>
+            <ul>
+              <li>Single page</li>
+              <li>Basic support</li>
+              <li>Community access</li>
+            </ul>
+            <button class="btn btn-primary" style="margin-top:8px">Get Started</button>
+          </div>
+
+          <div class="plan" style="border:2px solid rgba(124,92,255,0.12);transform:scale(1.02)">
+            <h4>Pro</h4>
+            <div class="price">₹499 / mo</div>
+            <div class="small">For creators who ship weekly</div>
+            <ul>
+              <li>Unlimited pages</li>
+              <li>Priority support</li>
+              <li>Design system</li>
+            </ul>
+            <button class="btn btn-primary" style="margin-top:8px">Choose Pro</button>
+          </div>
+
+          <div class="plan">
+            <h4>Agency</h4>
+            <div class="price">Contact</div>
+            <div class="small">Custom solutions for teams</div>
+            <ul>
+              <li>Design + build</li>
+              <li>White-label</li>
+              <li>SLAs & onboarding</li>
+            </ul>
+            <button class="btn btn-ghost" style="margin-top:8px">Contact Sales</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" style="margin-top:18px">
+        <h3 style="font-family:'Playfair Display',serif">Contact</h3>
+        <p style="color:var(--muted);margin-top:6px">Have a project or question? Drop a message — this form is non-functional in the static template but shows structure.</p>
+
+        <div class="contact fade-up" style="margin-top:12px">
+          <form onsubmit="handleSubmit(event)" style="display:flex;flex-direction:column;gap:12px">
+            <div class="field">
+              <label class="small">Name</label>
+              <input type="text" id="name" placeholder="Your name" required>
+            </div>
+            <div class="field">
+              <label class="small">Email</label>
+              <input type="email" id="email" placeholder="you@email.com" required>
+            </div>
+            <div class="field">
+              <label class="small">Message</label>
+              <textarea id="message" placeholder="Tell us about your project"></textarea>
+            </div>
+            <div style="display:flex;gap:10px;align-items:center">
+              <button class="btn btn-primary" type="submit">Send message</button>
+              <div class="small" id="form-status" aria-live="polite"></div>
+            </div>
+          </form>
+
+          <aside style="padding-left:8px;display:flex;flex-direction:column;justify-content:center">
+            <div style="background:var(--glass);padding:14px;border-radius:12px">
+              <strong>Office</strong>
+              <div class="small">Ludhiana, Punjab, India</div>
+              <div style="height:8px"></div>
+              <strong>Hours</strong>
+              <div class="small">Mon — Fri, 9am — 6pm</div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div>© <span id="year"></span> Aurora. Built with ❤️</div>
+      <div style="display:flex;gap:12px"><a href="#" style="color:var(--muted);text-decoration:none">Privacy</a><a href="#" style="color:var(--muted);text-decoration:none">Terms</a></div>
+    </footer>
+  </div>
+
+  <script>
+    // small helpers
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function toggleMenu(){
+      const nav = document.querySelector('nav');
+      nav.style.display = nav.style.display === 'flex' ? 'none' : 'flex';
+    }
+    function scrollToSection(id){
+      const el = document.getElementById(id);
+      if(el) el.scrollIntoView({behavior:'smooth',block:'start'});
+    }
+
+    function handleSubmit(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const msg = document.getElementById('message').value.trim();
+      const status = document.getElementById('form-status');
+      if(!name || !email){
+        status.textContent = 'Please add name and email.';return;
+      }
+      // fake submit animation
+      status.textContent = 'Sending...';
+      setTimeout(()=>{
+        status.textContent = 'Thanks — message received! (demo)';
+        document.querySelector('form').reset();
+      },900);
+    }
+
+    // reveal animations
+    document.addEventListener('DOMContentLoaded',()=>{
+      document.querySelectorAll('.fade-up').forEach((el,i)=>{
+        el.style.animationDelay = (i*80)+'ms';
+      });
+    });
+  </script>
+</body>
+</html>
